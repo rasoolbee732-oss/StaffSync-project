@@ -32,7 +32,8 @@ npm run dev                 # open http://localhost:5173
 | Role | Email |
 |---|---|
 | Admin | admin@staffsync.test |
-| HR | hr@staffsync.test |
+| HR | hr@staffsync.test |   
+
 | Manager | manager@staffsync.test |
 | Employee | employee@staffsync.test |
 
